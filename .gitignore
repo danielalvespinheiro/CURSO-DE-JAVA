@@ -1,1 +1,14 @@
-/.metadata/
+# Compilação e Bytecode Java
+*.class
+bin/
+
+# Eclipse workspace e metadados
+.metadata/
+.recommenders/
+*.log
+
+# Arquivos temporários e do Sistema Operacional
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
